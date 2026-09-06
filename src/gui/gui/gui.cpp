@@ -96,6 +96,7 @@ void audioWindow(int sizeX, int sizeY, audioParams &audio, ma_device &device) {
 
             if (ImGui::SmallButton("Save") || ImGui::Shortcut(ImGuiMod_Ctrl | ImGuiKey_S)) {
                 std::string savePath = getSavePath(fs::current_path().string());
+                std::cout << "Saving to " << savePath << std::endl;
                 std::string bDot, aDot;
 
                 std::stringstream ss(savePath);
